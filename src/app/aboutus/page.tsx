@@ -2,6 +2,6 @@ import React from 'react'
 
 export const page = () => {
   return (
-    <div>about page</div>
+    <div>about us</div>
   )
 }
